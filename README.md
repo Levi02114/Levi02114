@@ -2,7 +2,7 @@
 
 [트위터](https://x.com/home) [블루스카이](https://bsky.app/profile/levizui.bsky.social) [카톡 공개프로필](https://open.kakao.com/o/sGzPgt6g)
 
-개발이나 서비스 문의는 카톡 오픈채팅으로 문의주시면 감사하겠습니다.
+문의는 카톡 오픈채팅으로 문의주시면 감사하겠습니다.
 
 깃헙은 활동하면서 기록을 남기거나 작업한 프로젝트 등을 올려서 공유하는 용도로 사용하고 있습니다.
 
