@@ -1,6 +1,6 @@
 ## 안녕하세요 레비의 깃헙입니다.
 
-[트위터](https://x.com/home) [블루스카이](https://bsky.app/profile/levizui.bsky.social) [카톡 공개프로필](https://open.kakao.com/o/sGzPgt6g)
+[트위터]([https://x.com/home](https://x.com/soevenzui)) [블루스카이](https://bsky.app/profile/levizui.bsky.social) [카톡 공개프로필](https://open.kakao.com/o/sGzPgt6g)
 
 문의는 카톡 오픈채팅으로 문의주시면 감사하겠습니다.
 
